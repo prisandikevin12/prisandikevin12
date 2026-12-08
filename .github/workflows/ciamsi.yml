@@ -3,7 +3,7 @@ name: Daily Ciamsi Fortune
 on:
   schedule:
     - cron: "0 17 * * *" # 00:00 WIB setiap hari
-  workflow_dispatch:     # Biar bisa lo tes manual kapan aja
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -18,10 +18,10 @@ jobs:
       - name: Draw daily Ciamsi
         run: python3 scripts/ciamsi.py
 
-      - name: Commit & push updated README
+      - name: Commit & push updated SVG
         run: |
           git config user.name "Temple Keeper Bot"
           git config user.email "actions@github.com"
-          git add README.md
+          git add ciamsi.svg
           git diff --staged --quiet || git commit -m "chore: draw daily ciamsi fortune"
           git push
