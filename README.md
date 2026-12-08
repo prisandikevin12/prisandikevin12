@@ -22,5 +22,11 @@
 <br/>
 
 <div align="center">
-  <img src="./koi-pond.svg" alt="ASCII Koi Pond Footer" width="100%" />
+  <img src="./contrib.svg" alt="ASCII Contribution Heatmap" width="100%" />
+</div>
+
+<br/>
+
+<div align="center">
+  <img src="./koi-pond.svg" alt="ASCII Bamboo & Moonlit Pond" width="100%" />
 </div>
