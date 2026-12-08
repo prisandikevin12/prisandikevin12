@@ -7,6 +7,19 @@
 ### ❖ Daily Temple Fortune (Ciamsi)
 
 <!-- CIAMSI_START -->
+```text
+      ______________________________________________________________
+    / \                                                             \
+   |   |  [ CIAMSI // DAILY CODING FORTUNE — 2026-12-08 WIB ]         |
+    \_ |                                                             |
+       |  Lot    : 中吉 · MEDIUM LUCK                                  |
+       |  Wisdom : Steady commits build stronger temples than midnig |
+       |           ht sprints.                                       |
+       |  Omen   : Write one solid unit test                         |
+       |   __________________________________________________________|___
+       |  /                                                             /
+       \_/_____________________________________________________________/
+```
 <!-- CIAMSI_END -->
 
 | Project | Description | Stack |
