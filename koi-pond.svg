@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 155" width="820" height="155">
+  <defs>
+    <clipPath id="scene-clip">
+      <rect x="12" y="12" width="796" height="131" rx="4" />
+    </clipPath>
+    <style>
+      .bg { fill: #0d1117; stroke: #8b1e1e; stroke-width: 1.5; }
+      .corner { fill: #d4af37; font-family: 'Courier New', Consolas, monospace; font-size: 14px; }
+      .mono { font-family: 'Courier New', Consolas, monospace; font-size: 13px; white-space: pre; }
+      .bamboo { fill: #2f8156; opacity: 0.75; }
+      .mountain { fill: #30363d; }
+      .gold { fill: #d4af37; }
+      .muted { fill: #6e7681; }
+      .footer-tag { fill: #8b949e; font-size: 11px; }
+
+      .water-1 { fill: #484f58; animation: drift 6s ease-in-out infinite alternate; }
+      .water-2 { fill: #30363d; animation: drift 8s ease-in-out infinite alternate-reverse; }
+      .moon { fill: #d4af37; animation: glow 4s ease-in-out infinite; }
+
+      .p1 { fill: #ff4d4d; animation: fall 7s linear infinite; }
+      .p2 { fill: #e03131; animation: fall 9s linear infinite -3s; }
+      .p3 { fill: #ff4d4d; animation: fall 8s linear infinite -5s; }
+      .p4 { fill: #d4af37; animation: fall 10s linear infinite -1.5s; }
+
+      @keyframes drift {
+        0%   { transform: translateX(-8px); }
+        100% { transform: translateX(8px); }
+      }
+      @keyframes glow {
+        0%, 100% { opacity: 0.75; }
+        50%      { opacity: 1; }
+      }
+      @keyframes fall {
+        0%   { transform: translate(0px, -10px); opacity: 0; }
+        15%  { opacity: 0.9; }
+        85%  { opacity: 0.9; }
+        100% { transform: translate(35px, 130px); opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  
+  <rect class="bg" x="4" y="4" width="812" height="147" rx="8" />
+  <text class="corner" x="14" y="24">╔</text>
+  <text class="corner" x="794" y="24">╗</text>
+  <text class="corner" x="14" y="142">╚</text>
+  <text class="corner" x="794" y="142">╝</text>
+
+  
+  <g clip-path="url(#scene-clip)" class="mono">
+    
+    <g class="bamboo">
+      <text x="34" y="32" xml:space="preserve">   |  \    |  </text>
+      <text x="34" y="48" xml:space="preserve">  /|   |  /|  </text>
+      <text x="34" y="64" xml:space="preserve">   |   |   |  </text>
+      <text x="34" y="80" xml:space="preserve">  \|   |/  |  </text>
+      <text x="34" y="96" xml:space="preserve">   |   |   |\ </text>
+      <text x="34" y="112" xml:space="preserve">   |  /|   |  </text>
+      <text x="34" y="128" xml:space="preserve">   |   |   |  </text>
+    </g>
+
+    
+    <g class="bamboo">
+      <text x="678" y="32" xml:space="preserve">  |    /  |   </text>
+      <text x="678" y="48" xml:space="preserve">  |\  |   |\  </text>
+      <text x="678" y="64" xml:space="preserve">  |   |   |   </text>
+      <text x="678" y="80" xml:space="preserve">  |  \|   |/  </text>
+      <text x="678" y="96" xml:space="preserve"> /|   |   |   </text>
+      <text x="678" y="112" xml:space="preserve">  |   |\  |   </text>
+      <text x="678" y="128" xml:space="preserve">  |   |   |   </text>
+    </g>
+
+    
+    <g class="moon">
+      <text x="530" y="36" xml:space="preserve">  _.._ </text>
+      <text x="530" y="50" xml:space="preserve">.'  .' </text>
+      <text x="530" y="64" xml:space="preserve">|  (   </text>
+      <text x="530" y="78" xml:space="preserve">'.__'. </text>
+    </g>
+
+    
+    <g class="mountain">
+      <text x="175" y="54" xml:space="preserve">               /\                           </text>
+      <text x="175" y="68" xml:space="preserve">      /\      /  \          /\              </text>
+      <text x="175" y="82" xml:space="preserve">     /  \    /    \   /\   /  \      /\     </text>
+      <text x="175" y="96" xml:space="preserve">____/    \__/      \_/  \_/    \____/  \____</text>
+    </g>
+
+    
+    <text class="water-1" x="155" y="112" xml:space="preserve">~   ~     ~       ~     ~       ~     ~       ~     ~   ~</text>
+    <text class="water-2" x="180" y="124" xml:space="preserve">~      ~     ~        ~     ~       ~      ~     ~    ~</text>
+
+    
+    <text class="p1" x="190" y="18">✿</text>
+    <text class="p2" x="350" y="18">·</text>
+    <text class="p3" x="490" y="18">*</text>
+    <text class="p4" x="610" y="18">·</text>
+
+    
+    <text class="footer-tag" x="410" y="139" text-anchor="middle">◈  s t i l l   w a t e r s ,   c l e a n   c o d e  ◈</text>
+  </g>
+</svg>
