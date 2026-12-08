@@ -4,7 +4,10 @@
 
 <br/>
 
-### ❖ Featured Scrolls
+### ❖ Daily Temple Fortune (Ciamsi)
+
+<!-- CIAMSI_START -->
+<!-- CIAMSI_END -->
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
