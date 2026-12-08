@@ -12,10 +12,10 @@
     / \                                                             \
    |   |  [ CIAMSI // DAILY CODING FORTUNE — 2026-12-08 WIB ]         |
     \_ |                                                             |
-       |  Lot    : 中吉 · MEDIUM LUCK                                  |
-       |  Wisdom : Steady commits build stronger temples than midnig |
-       |           ht sprints.                                       |
-       |  Omen   : Write one solid unit test                         |
+       |  Lot    : 末吉 · FUTURE LUCK                                  |
+       |  Wisdom : Patience in debugging brings clarity before sunse |
+       |           t.                                                |
+       |  Omen   : Step away from the screen for 5 mins              |
        |   __________________________________________________________|___
        |  /                                                             /
        \_/_____________________________________________________________/
