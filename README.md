@@ -7,20 +7,11 @@
 ### ❖ Daily Temple Fortune (Ciamsi)
 
 <!-- CIAMSI_START -->
-```text
-      ______________________________________________________________
-    / \                                                             \
-   |   |  [ CIAMSI // DAILY CODING FORTUNE — 2026-12-08 WIB ]         |
-    \_ |                                                             |
-       |  Lot    : 末吉 · FUTURE LUCK                                  |
-       |  Wisdom : Patience in debugging brings clarity before sunse |
-       |           t.                                                |
-       |  Omen   : Step away from the screen for 5 mins              |
-       |   __________________________________________________________|___
-       |  /                                                             /
-       \_/_____________________________________________________________/
-```
 <!-- CIAMSI_END -->
+
+---
+
+### ❖ Featured Scrolls
 
 | Project | Description | Stack |
 | :--- | :--- | :--- |
@@ -29,9 +20,8 @@
 | **[pgvault](https://github.com/prisandikevin12/pgvault)** | PostgreSQL project & database tooling | `PostgreSQL` |
 | **[Lily-Ascii](https://github.com/prisandikevin12/Lily-Ascii)** | Generative blooming lily ASCII canvas animation | `HTML5 Canvas` `JavaScript` |
 
----
+<br/>
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=prisandikevin12&show_icons=true&hide_border=false&bg_color=0d1117&border_color=8b1e1e&title_color=d4af37&icon_color=c92a2a&text_color=d0d7de" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=prisandikevin12&layout=compact&hide_border=false&bg_color=0d1117&border_color=8b1e1e&title_color=d4af37&icon_color=c92a2a&text_color=d0d7de" />
+  <sub>═══════════════════════ ◈ ═══════════════════════</sub>
 </div>
