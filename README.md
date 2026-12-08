@@ -22,5 +22,5 @@
 <br/>
 
 <div align="center">
-  <sub>═══════════════════════ ◈ ═══════════════════════</sub>
+  <img src="./koi-pond.svg" alt="ASCII Koi Pond Footer" width="100%" />
 </div>
