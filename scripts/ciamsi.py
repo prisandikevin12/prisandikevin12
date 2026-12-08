@@ -1,5 +1,7 @@
 import random
 import re
+import textwrap
+import unicodedata
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
@@ -15,27 +17,38 @@ FORTUNES = [
     ("凶 · CAUTION", "Beware of quick fixes in production. Backup before you touch it.", "Double-check your .env file"),
 ]
 
+def pad(text: str, width: int) -> str:
+    # Hitung lebar asli (karakter Mandarin = 2 kolom)
+    visual_len = sum(2 if unicodedata.east_asian_width(c) in ("W", "F") else 1 for c in text)
+    return text + " " * max(0, width - visual_len)
+
 wib = timezone(timedelta(hours=7))
 today = datetime.now(wib).strftime("%Y-%m-%d")
 rank, wisdom, omen = random.choice(FORTUNES)
 
-scroll = f"""```text
-      ______________________________________________________________
-    / \\                                                             \\
-   |   |  [ CIAMSI // DAILY CODING FORTUNE — {today} WIB ]         |
-    \\_ |                                                             |
-       |  Lot    : {rank:<49} |
-       |  Wisdom : {wisdom[:49]:<49} |"""
+wrapped = textwrap.wrap(wisdom, width=48)
+header = f"[ CIAMSI // DAILY CODING FORTUNE — {today} WIB ]"
 
-if len(wisdom) > 49:
-    scroll += f"\n       |           {wisdom[49:]:<49} |"
+lines = [
+    "      ______________________________________________________________",
+    "    / \\                                                             \\",
+    f"   |   |  {pad(header, 59)}|",
+    "    \\_ |                                                             |",
+    f"       |  Lot    : {pad(rank, 50)}|",
+    f"       |  Wisdom : {pad(wrapped[0], 50)}|",
+]
 
-scroll += f"""
-       |  Omen   : {omen:<49} |
-       |   __________________________________________________________|___
-       |  /                                                             /
-       \\_/_____________________________________________________________/
-```"""
+for extra in wrapped[1:]:
+    lines.append(f"       |           {pad(extra, 50)}|")
+
+lines += [
+    f"       |  Omen   : {pad(omen, 50)}|",
+    "       |   __________________________________________________________|___",
+    "       |  /                                                             /",
+    "       \\_/_____________________________________________________________/",
+]
+
+scroll = "```text\n" + "\n".join(lines) + "\n```"
 
 readme_path = Path("README.md")
 content = readme_path.read_text(encoding="utf-8")
