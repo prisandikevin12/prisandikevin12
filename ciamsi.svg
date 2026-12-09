@@ -29,7 +29,7 @@
 
   <!-- Red Temple Seal (Left) -->
   <rect class="seal-box" x="46" y="42" width="84" height="92" rx="6" />
-  <text class="seal-char" x="88" y="84" text-anchor="middle">中</text>
+  <text class="seal-char" x="88" y="84" text-anchor="middle">小</text>
   <text class="seal-char" x="88" y="122" text-anchor="middle">吉</text>
 
   <!-- Vertical Divider -->
@@ -38,12 +38,12 @@
   <!-- Fortune Text (Right) -->
   <g class="mono">
     <text class="gold" x="175" y="42">❖ CIAMSI // DAILY CODING FORTUNE</text>
-    <text class="muted" x="780" y="42" text-anchor="end">2026-12-08 WIB</text>
+    <text class="muted" x="780" y="42" text-anchor="end">2026-12-09 WIB</text>
     <text class="crimson" x="175" y="58">════════════════════════════════════════════════════════════════════════</text>
 
-    <text x="175" y="82"><tspan class="label">lot    </tspan><tspan class="muted">: </tspan><tspan class="crimson" font-weight="bold">MEDIUM LUCK</tspan></text>
-    <text x="175" y="106"><tspan class="label">wisdom </tspan><tspan class="muted">: </tspan><tspan class="val">Steady commits build stronger temples than midnight</tspan></text>
-    <text x="175" y="124"><tspan class="val">         sprints.</tspan></text>
-    <text x="175" y="148"><tspan class="label">omen   </tspan><tspan class="muted">: </tspan><tspan class="val">Write one solid unit test</tspan></text>
+    <text x="175" y="82"><tspan class="label">lot    </tspan><tspan class="muted">: </tspan><tspan class="crimson" font-weight="bold">SMALL LUCK</tspan></text>
+    <text x="175" y="106"><tspan class="label">wisdom </tspan><tspan class="muted">: </tspan><tspan class="val">The answer hides in the documentation you almost</tspan></text>
+    <text x="175" y="124"><tspan class="val">         skipped.</tspan></text>
+    <text x="175" y="148"><tspan class="label">omen   </tspan><tspan class="muted">: </tspan><tspan class="val">Read the changelog</tspan></text>
   </g>
 </svg>

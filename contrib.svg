@@ -27,7 +27,7 @@
   <!-- Header -->
   <g class="mono">
     <text class="gold" x="38" y="40">❖ OFFERINGS // CONTRIBUTION HEATMAP</text>
-    <text class="muted" x="782" y="40" text-anchor="end">88 commits in the last year</text>
+    <text class="muted" x="782" y="40" text-anchor="end">99 commits in the last year</text>
     <text class="crimson" x="38" y="56">══════════════════════════════════════════════════════════════════════════════════════════</text>
 
     <!-- Day Labels -->
@@ -398,6 +398,7 @@
     <text class="cell l3" x="769.6" y="84">▓</text>
     <text class="cell l2" x="769.6" y="100">▒</text>
     <text class="cell l4" x="769.6" y="116">█</text>
+    <text class="cell l2" x="769.6" y="132">▒</text>
   </g>
 
   <!-- Legend -->
