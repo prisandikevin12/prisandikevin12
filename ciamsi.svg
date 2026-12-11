@@ -29,7 +29,7 @@
 
   <!-- Red Temple Seal (Left) -->
   <rect class="seal-box" x="46" y="42" width="84" height="92" rx="6" />
-  <text class="seal-char" x="88" y="84" text-anchor="middle">大</text>
+  <text class="seal-char" x="88" y="84" text-anchor="middle">末</text>
   <text class="seal-char" x="88" y="122" text-anchor="middle">吉</text>
 
   <!-- Vertical Divider -->
@@ -38,12 +38,11 @@
   <!-- Fortune Text (Right) -->
   <g class="mono">
     <text class="gold" x="175" y="42">❖ CIAMSI // DAILY CODING FORTUNE</text>
-    <text class="muted" x="780" y="42" text-anchor="end">2026-12-10 WIB</text>
+    <text class="muted" x="780" y="42" text-anchor="end">2026-12-11 WIB</text>
     <text class="crimson" x="175" y="58">════════════════════════════════════════════════════════════════════════</text>
 
-    <text x="175" y="82"><tspan class="label">lot    </tspan><tspan class="muted">: </tspan><tspan class="crimson" font-weight="bold">GREAT LUCK</tspan></text>
-    <text x="175" y="106"><tspan class="label">wisdom </tspan><tspan class="muted">: </tspan><tspan class="val">A bug you feared will dissolve on the very first</tspan></text>
-    <text x="175" y="124"><tspan class="val">         breakpoint.</tspan></text>
-    <text x="175" y="148"><tspan class="label">omen   </tspan><tspan class="muted">: </tspan><tspan class="val">Clear cache &amp; take a sip of coffee</tspan></text>
+    <text x="175" y="82"><tspan class="label">lot    </tspan><tspan class="muted">: </tspan><tspan class="crimson" font-weight="bold">FUTURE LUCK</tspan></text>
+    <text x="175" y="106"><tspan class="label">wisdom </tspan><tspan class="muted">: </tspan><tspan class="val">Patience in debugging brings clarity before sunset.</tspan></text>
+    <text x="175" y="132"><tspan class="label">omen   </tspan><tspan class="muted">: </tspan><tspan class="val">Step away from the screen for 5 mins</tspan></text>
   </g>
 </svg>

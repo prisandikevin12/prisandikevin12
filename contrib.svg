@@ -400,6 +400,7 @@
     <text class="cell l4" x="769.6" y="116">█</text>
     <text class="cell l2" x="769.6" y="132">▒</text>
     <text class="cell l0" x="769.6" y="148">·</text>
+    <text class="cell l0" x="769.6" y="164">·</text>
   </g>
 
   <!-- Legend -->
