@@ -29,7 +29,7 @@
 
   <!-- Red Temple Seal (Left) -->
   <rect class="seal-box" x="46" y="42" width="84" height="92" rx="6" />
-  <text class="seal-char" x="88" y="84" text-anchor="middle">中</text>
+  <text class="seal-char" x="88" y="84" text-anchor="middle">大</text>
   <text class="seal-char" x="88" y="122" text-anchor="middle">吉</text>
 
   <!-- Vertical Divider -->
@@ -38,12 +38,12 @@
   <!-- Fortune Text (Right) -->
   <g class="mono">
     <text class="gold" x="175" y="42">❖ CIAMSI // DAILY CODING FORTUNE</text>
-    <text class="muted" x="780" y="42" text-anchor="end">2026-12-16 WIB</text>
+    <text class="muted" x="780" y="42" text-anchor="end">2026-12-17 WIB</text>
     <text class="crimson" x="175" y="58">════════════════════════════════════════════════════════════════════════</text>
 
-    <text x="175" y="82"><tspan class="label">lot    </tspan><tspan class="muted">: </tspan><tspan class="crimson" font-weight="bold">MEDIUM LUCK</tspan></text>
-    <text x="175" y="106"><tspan class="label">wisdom </tspan><tspan class="muted">: </tspan><tspan class="val">Steady commits build stronger temples than midnight</tspan></text>
-    <text x="175" y="124"><tspan class="val">         sprints.</tspan></text>
-    <text x="175" y="148"><tspan class="label">omen   </tspan><tspan class="muted">: </tspan><tspan class="val">Write one solid unit test</tspan></text>
+    <text x="175" y="82"><tspan class="label">lot    </tspan><tspan class="muted">: </tspan><tspan class="crimson" font-weight="bold">GREAT LUCK</tspan></text>
+    <text x="175" y="106"><tspan class="label">wisdom </tspan><tspan class="muted">: </tspan><tspan class="val">Your next push will pass without a single merge</tspan></text>
+    <text x="175" y="124"><tspan class="val">         conflict.</tspan></text>
+    <text x="175" y="148"><tspan class="label">omen   </tspan><tspan class="muted">: </tspan><tspan class="val">git push --force-with-lease</tspan></text>
   </g>
 </svg>
