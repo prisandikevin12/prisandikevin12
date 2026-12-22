@@ -29,8 +29,7 @@
 
   <!-- Red Temple Seal (Left) -->
   <rect class="seal-box" x="46" y="42" width="84" height="92" rx="6" />
-  <text class="seal-char" x="88" y="84" text-anchor="middle">末</text>
-  <text class="seal-char" x="88" y="122" text-anchor="middle">吉</text>
+  <text class="seal-char" x="88" y="106" text-anchor="middle">吉</text>
 
   <!-- Vertical Divider -->
   <line class="divider" x1="152" y1="28" x2="152" y2="148" />
@@ -38,11 +37,11 @@
   <!-- Fortune Text (Right) -->
   <g class="mono">
     <text class="gold" x="175" y="42">❖ CIAMSI // DAILY CODING FORTUNE</text>
-    <text class="muted" x="780" y="42" text-anchor="end">2026-12-22 WIB</text>
+    <text class="muted" x="780" y="42" text-anchor="end">2026-12-23 WIB</text>
     <text class="crimson" x="175" y="58">════════════════════════════════════════════════════════════════════════</text>
 
-    <text x="175" y="82"><tspan class="label">lot    </tspan><tspan class="muted">: </tspan><tspan class="crimson" font-weight="bold">FUTURE LUCK</tspan></text>
-    <text x="175" y="106"><tspan class="label">wisdom </tspan><tspan class="muted">: </tspan><tspan class="val">Patience in debugging brings clarity before sunset.</tspan></text>
-    <text x="175" y="132"><tspan class="label">omen   </tspan><tspan class="muted">: </tspan><tspan class="val">Step away from the screen for 5 mins</tspan></text>
+    <text x="175" y="82"><tspan class="label">lot    </tspan><tspan class="muted">: </tspan><tspan class="crimson" font-weight="bold">BLESSING</tspan></text>
+    <text x="175" y="106"><tspan class="label">wisdom </tspan><tspan class="muted">: </tspan><tspan class="val">An old side project will spark a fresh idea today.</tspan></text>
+    <text x="175" y="132"><tspan class="label">omen   </tspan><tspan class="muted">: </tspan><tspan class="val">Revisit an archived repo</tspan></text>
   </g>
 </svg>
