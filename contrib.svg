@@ -27,7 +27,7 @@
   <!-- Header -->
   <g class="mono">
     <text class="gold" x="38" y="40">❖ OFFERINGS // CONTRIBUTION HEATMAP</text>
-    <text class="muted" x="782" y="40" text-anchor="end">104 commits in the last year</text>
+    <text class="muted" x="782" y="40" text-anchor="end">105 commits in the last year</text>
     <text class="crimson" x="38" y="56">══════════════════════════════════════════════════════════════════════════════════════════</text>
 
     <!-- Day Labels -->
@@ -39,21 +39,21 @@
   <!-- ASCII Heatmap Grid -->
   <g>
     <text class="cell l0" x="76.0" y="84">·</text>
-    <text class="cell l0" x="76.0" y="100">·</text>
+    <text class="cell l2" x="76.0" y="100">▒</text>
     <text class="cell l0" x="76.0" y="116">·</text>
     <text class="cell l0" x="76.0" y="132">·</text>
     <text class="cell l0" x="76.0" y="148">·</text>
     <text class="cell l0" x="76.0" y="164">·</text>
     <text class="cell l0" x="76.0" y="180">·</text>
     <text class="cell l0" x="89.6" y="84">·</text>
-    <text class="cell l2" x="89.6" y="100">▒</text>
+    <text class="cell l1" x="89.6" y="100">░</text>
     <text class="cell l0" x="89.6" y="116">·</text>
     <text class="cell l0" x="89.6" y="132">·</text>
     <text class="cell l0" x="89.6" y="148">·</text>
     <text class="cell l0" x="89.6" y="164">·</text>
     <text class="cell l0" x="89.6" y="180">·</text>
     <text class="cell l0" x="103.2" y="84">·</text>
-    <text class="cell l1" x="103.2" y="100">░</text>
+    <text class="cell l0" x="103.2" y="100">·</text>
     <text class="cell l0" x="103.2" y="116">·</text>
     <text class="cell l0" x="103.2" y="132">·</text>
     <text class="cell l0" x="103.2" y="148">·</text>
@@ -66,14 +66,14 @@
     <text class="cell l0" x="116.8" y="148">·</text>
     <text class="cell l0" x="116.8" y="164">·</text>
     <text class="cell l0" x="116.8" y="180">·</text>
-    <text class="cell l0" x="130.4" y="84">·</text>
+    <text class="cell l1" x="130.4" y="84">░</text>
     <text class="cell l0" x="130.4" y="100">·</text>
     <text class="cell l0" x="130.4" y="116">·</text>
     <text class="cell l0" x="130.4" y="132">·</text>
     <text class="cell l0" x="130.4" y="148">·</text>
     <text class="cell l0" x="130.4" y="164">·</text>
     <text class="cell l0" x="130.4" y="180">·</text>
-    <text class="cell l1" x="144.0" y="84">░</text>
+    <text class="cell l0" x="144.0" y="84">·</text>
     <text class="cell l0" x="144.0" y="100">·</text>
     <text class="cell l0" x="144.0" y="116">·</text>
     <text class="cell l0" x="144.0" y="132">·</text>
@@ -357,51 +357,45 @@
     <text class="cell l0" x="688.0" y="100">·</text>
     <text class="cell l0" x="688.0" y="116">·</text>
     <text class="cell l0" x="688.0" y="132">·</text>
-    <text class="cell l0" x="688.0" y="148">·</text>
-    <text class="cell l0" x="688.0" y="164">·</text>
-    <text class="cell l0" x="688.0" y="180">·</text>
+    <text class="cell l2" x="688.0" y="148">▒</text>
+    <text class="cell l1" x="688.0" y="164">░</text>
+    <text class="cell l2" x="688.0" y="180">▒</text>
     <text class="cell l0" x="701.6" y="84">·</text>
-    <text class="cell l0" x="701.6" y="100">·</text>
-    <text class="cell l0" x="701.6" y="116">·</text>
-    <text class="cell l0" x="701.6" y="132">·</text>
-    <text class="cell l2" x="701.6" y="148">▒</text>
-    <text class="cell l1" x="701.6" y="164">░</text>
-    <text class="cell l2" x="701.6" y="180">▒</text>
+    <text class="cell l3" x="701.6" y="100">▓</text>
+    <text class="cell l2" x="701.6" y="116">▒</text>
+    <text class="cell l2" x="701.6" y="132">▒</text>
+    <text class="cell l0" x="701.6" y="148">·</text>
+    <text class="cell l0" x="701.6" y="164">·</text>
+    <text class="cell l3" x="701.6" y="180">▓</text>
     <text class="cell l0" x="715.2" y="84">·</text>
-    <text class="cell l3" x="715.2" y="100">▓</text>
-    <text class="cell l2" x="715.2" y="116">▒</text>
-    <text class="cell l2" x="715.2" y="132">▒</text>
+    <text class="cell l0" x="715.2" y="100">·</text>
+    <text class="cell l0" x="715.2" y="116">·</text>
+    <text class="cell l0" x="715.2" y="132">·</text>
     <text class="cell l0" x="715.2" y="148">·</text>
     <text class="cell l0" x="715.2" y="164">·</text>
-    <text class="cell l3" x="715.2" y="180">▓</text>
-    <text class="cell l0" x="728.8" y="84">·</text>
-    <text class="cell l0" x="728.8" y="100">·</text>
-    <text class="cell l0" x="728.8" y="116">·</text>
-    <text class="cell l0" x="728.8" y="132">·</text>
+    <text class="cell l2" x="715.2" y="180">▒</text>
+    <text class="cell l3" x="728.8" y="84">▓</text>
+    <text class="cell l2" x="728.8" y="100">▒</text>
+    <text class="cell l4" x="728.8" y="116">█</text>
+    <text class="cell l2" x="728.8" y="132">▒</text>
     <text class="cell l0" x="728.8" y="148">·</text>
-    <text class="cell l0" x="728.8" y="164">·</text>
-    <text class="cell l2" x="728.8" y="180">▒</text>
-    <text class="cell l3" x="742.4" y="84">▓</text>
-    <text class="cell l2" x="742.4" y="100">▒</text>
-    <text class="cell l4" x="742.4" y="116">█</text>
-    <text class="cell l2" x="742.4" y="132">▒</text>
+    <text class="cell l1" x="728.8" y="164">░</text>
+    <text class="cell l0" x="728.8" y="180">·</text>
+    <text class="cell l0" x="742.4" y="84">·</text>
+    <text class="cell l0" x="742.4" y="100">·</text>
+    <text class="cell l0" x="742.4" y="116">·</text>
+    <text class="cell l0" x="742.4" y="132">·</text>
     <text class="cell l0" x="742.4" y="148">·</text>
-    <text class="cell l1" x="742.4" y="164">░</text>
+    <text class="cell l0" x="742.4" y="164">·</text>
     <text class="cell l0" x="742.4" y="180">·</text>
     <text class="cell l0" x="756.0" y="84">·</text>
     <text class="cell l0" x="756.0" y="100">·</text>
     <text class="cell l0" x="756.0" y="116">·</text>
     <text class="cell l0" x="756.0" y="132">·</text>
     <text class="cell l0" x="756.0" y="148">·</text>
-    <text class="cell l0" x="756.0" y="164">·</text>
-    <text class="cell l0" x="756.0" y="180">·</text>
-    <text class="cell l0" x="769.6" y="84">·</text>
-    <text class="cell l0" x="769.6" y="100">·</text>
-    <text class="cell l0" x="769.6" y="116">·</text>
-    <text class="cell l0" x="769.6" y="132">·</text>
-    <text class="cell l0" x="769.6" y="148">·</text>
-    <text class="cell l1" x="769.6" y="164">░</text>
-    <text class="cell l1" x="769.6" y="180">░</text>
+    <text class="cell l1" x="756.0" y="164">░</text>
+    <text class="cell l1" x="756.0" y="180">░</text>
+    <text class="cell l1" x="769.6" y="84">░</text>
   </g>
 
   <!-- Legend -->
