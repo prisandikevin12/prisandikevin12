@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 356" width="1000" height="356">
+<style>text{font-family:'Courier New',monospace;fill:#ffe7b2} .jade{fill:#8de3ca}.red{fill:#ff8067}.ivory{fill:#fff4da} @media(prefers-reduced-motion:no-preference){.spark{animation:pulse 3s ease-in-out infinite alternate}.drift{animation:glide 9s ease-in-out infinite alternate}.swing{animation:sway 4s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:top center}}@keyframes pulse{to{opacity:.32}}@keyframes glide{to{transform:translateX(22px)}}@keyframes sway{from{transform:rotate(-6deg)}to{transform:rotate(6deg)}}</style>
+<rect width="100%" height="100%" rx="18" fill="#0c111c"/>
+<defs>
+<linearGradient id="dusk" x2="0" y2="1"><stop stop-color="#211c31"/><stop offset=".75" stop-color="#bd5747"/><stop offset="1" stop-color="#ffa758"/></linearGradient>
+<clipPath id="window"><path d="M34 356V182a182 162 0 0 1 364 0v174Z"/></clipPath>
+<g id="lantern" class="swing"><path stroke="#ffc470" stroke-width="2" d="M0 0v64"/><rect x="-12" y="13" width="24" height="36" rx="11" fill="#f4442b"/><ellipse cy="31" rx="6" ry="18" fill="#ffca60" class="spark"/></g>
+</defs>
+<g clip-path="url(#window)">
+<rect width="400" height="356" fill="url(#dusk)"/>
+<circle cx="216" cy="156" r="88" fill="#ffdc91"/><circle cx="216" cy="156" r="98" stroke="#ffcb77" fill="none" opacity=".55"/>
+<path fill="#603349" d="M25 148l78 71 44 -44 122 70 97 -107 50 67v154H25Z"/>
+<path fill="#191b2b" d="M25 217l109 48 165 1 102 -91v181H25Z"/>
+<path d="M113 182h206v100H113Z" fill="#351927"/>
+<rect x="129" y="200" width="7" height="55" fill="#ffe08c"/><rect x="143" y="200" width="7" height="55" fill="#ffa04a"/><rect x="157" y="200" width="7" height="55" fill="#ffa04a"/><rect x="171" y="200" width="7" height="55" fill="#ffe08c"/><rect x="185" y="200" width="7" height="55" fill="#ffa04a"/><rect x="199" y="200" width="7" height="55" fill="#ffa04a"/><rect x="213" y="200" width="7" height="55" fill="#ffe08c"/><rect x="227" y="200" width="7" height="55" fill="#ffa04a"/><rect x="241" y="200" width="7" height="55" fill="#ffa04a"/><rect x="255" y="200" width="7" height="55" fill="#ffe08c"/><rect x="269" y="200" width="7" height="55" fill="#ffa04a"/><rect x="283" y="200" width="7" height="55" fill="#ffa04a"/><rect x="297" y="200" width="7" height="55" fill="#ffe08c"/>
+<path fill="#28182a" stroke="#e05836" stroke-width="5" d="M191 281V194H241V281Z"/>
+<path stroke="#ffd689" d="M216 200v80M107 192h218M107 263h80m58 0h80"/>
+<path fill="#151423" stroke="#ffd280" stroke-width="3" d="M164 122Q122 167 55 144Q79 186 128 186H304Q353 186 377 144Q310 167 268 122Q216 132 164 122Z"/>
+<path stroke="#bd5441" stroke-width="3" d="M155 137h122"/><path stroke="#bd5441" stroke-width="3" d="M143 148h146"/><path stroke="#bd5441" stroke-width="3" d="M131 159h170"/><path stroke="#bd5441" stroke-width="3" d="M119 170h194"/>
+<path stroke="#ffcb69" stroke-width="4" fill="none" d="M145 108Q160 135 216 121Q272 135 287 108"/>
+<use href="#lantern" x="89" y="175"/><use href="#lantern" x="343" y="175"/>
+<path stroke="#cc8661" stroke-width="3" d="M161 279h110"/><path stroke="#cc8661" stroke-width="3" d="M149 290h134"/><path stroke="#cc8661" stroke-width="3" d="M137 301h158"/><path stroke="#cc8661" stroke-width="3" d="M125 312h182"/><path stroke="#cc8661" stroke-width="3" d="M113 323h206"/><path stroke="#cc8661" stroke-width="3" d="M101 334h230"/><path stroke="#cc8661" stroke-width="3" d="M89 345h254"/><path stroke="#cc8661" stroke-width="3" d="M77 356h278"/>
+</g>
+<path stroke="#e5b877" stroke-width="2" fill="none" d="M34 356V182a182 162 0 0 1 364 0v174"/>
+<text x="449" y="58" font-size="17" letter-spacing="3" class="red">I  /  KEVIN PRI SANDI</text>
+<text x="445" y="124" style="font:bold 55px Georgia,serif">Sanctuary</text>
+<text x="449" y="166" style="font:23px Georgia,serif" class="ivory">Software engineering · Jakarta, Indonesia</text>
+<path stroke="#764541" d="M449 194H948"/>
+<text x="449" y="231" font-size="17" class="jade">LANGUAGES</text>
+<text x="449" y="262" style="font:21px Arial,sans-serif" class="ivory">Dart · TypeScript · Java · SQL · JavaScript</text>
+<text x="449" y="311" style="font:21px Arial,sans-serif">Flutter · React · PostgreSQL · FFmpeg</text>
+</svg>
