@@ -1,32 +1,22 @@
-<div align="center">
-  <img src="./temple.svg" alt="Chinese Temple ASCII Sanctuary" width="100%" />
-</div>
+<img width="100%" src="./moon-gate.svg" alt="Veezu — Kevin Pri Sandi, Jakarta. Desktop tools, web systems and generative ASCII art." />
 
-<br/>
+<p align="center">
+<a href="https://github.com/prisandikevin12/audiophile_toolkit"><img width="49%" src="./scroll-0.svg" alt="audiophile_toolkit — Audio inspection &amp; blind ABX tests" /></a>
+<a href="https://github.com/prisandikevin12/pgvault"><img width="49%" src="./scroll-1.svg" alt="pgvault — Streaming PostgreSQL backups" /></a>
+<br />
+<a href="https://github.com/prisandikevin12/SIPARKIR"><img width="49%" src="./scroll-2.svg" alt="SIPARKIR — QR parking for university campuses" /></a>
+<a href="https://github.com/prisandikevin12/Lily-Ascii"><img width="49%" src="./scroll-3.svg" alt="Lily-Ascii — A lily in bloom, drawn in code" /></a>
+</p>
 
-<div align="center">
-  <img src="./ciamsi.svg" alt="Daily Temple Fortune (Ciamsi)" width="100%" />
-</div>
+<img width="100%" src="./ciamsi.svg" alt="Ciamsi — daily coding fortune" />
 
-<br/>
+<details>
+<summary>☾ &nbsp; Enter the old temple · ASCII archive</summary>
 
-### ❖ Featured Scrolls
+![Original temple](./temple.svg)
 
-| Project | Description | Stack |
-| :--- | :--- | :--- |
-| **[audiophile_toolkit](https://github.com/prisandikevin12/audiophile_toolkit)** | Windows desktop audio toolkit & blind ABX testing | `Flutter` `FFmpeg` |
-| **[SIPARKIR](https://github.com/prisandikevin12/SIPARKIR)** | Smart parking management & QR system | `React` `TypeScript` `Supabase` |
-| **[pgvault](https://github.com/prisandikevin12/pgvault)** | Zero-disk streaming PostgreSQL backup vault | `Go` `PostgreSQL` `Docker` |
-| **[Lily-Ascii](https://github.com/prisandikevin12/Lily-Ascii)** | Generative blooming lily ASCII canvas animation | `HTML5 Canvas` `JavaScript` |
+![Contribution heatmap](./contrib.svg)
 
-<br/>
+![Bamboo and moonlit koi pond](./koi-pond.svg)
 
-<div align="center">
-  <img src="./contrib.svg" alt="ASCII Contribution Heatmap" width="100%" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="./koi-pond.svg" alt="ASCII Bamboo & Moonlit Pond" width="100%" />
-</div>
+</details>
