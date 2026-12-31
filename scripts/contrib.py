@@ -41,86 +41,37 @@ cal = data["data"]["user"]["contributionsCollection"]["contributionCalendar"]
 total = cal["totalContributions"]
 weeks = cal["weeks"][-52:]
 
-def glyph_and_class(count: int):
-    if count == 0:
-        return "·", "l0"
-    if count <= 2:
-        return "░", "l1"
-    if count <= 5:
-        return "▒", "l2"
-    if count <= 9:
-        return "▓", "l3"
-    return "█", "l4"
 
-cells = []
-start_x = 76
-start_y = 84
-step_x = 13.6
-step_y = 16
-
-for col, week in enumerate(weeks):
-    x = start_x + col * step_x
-    for row, day in enumerate(week["contributionDays"]):
-        y = start_y + row * step_y
-        ch, cls = glyph_and_class(day["contributionCount"])
-        cells.append(f'    <text class="cell {cls}" x="{x:.1f}" y="{y}">{ch}</text>')
-
-cells_svg = "\n".join(cells)
-
-svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 225" width="820" height="225">
-  <defs>
-    <style>
-      .bg {{ fill: #0d1117; stroke: #8b1e1e; stroke-width: 1.5; }}
-      .corner {{ fill: #d4af37; font-family: 'Courier New', Consolas, monospace; font-size: 14px; }}
-      .mono {{ font-family: 'Courier New', Consolas, monospace; font-size: 13px; white-space: pre; }}
-      .gold {{ fill: #d4af37; font-weight: bold; }}
-      .crimson {{ fill: #e03131; }}
-      .muted {{ fill: #6e7681; font-size: 11px; }}
-      .cell {{ font-family: 'Courier New', Consolas, monospace; font-size: 13px; text-anchor: middle; }}
-
-      .l0 {{ fill: #30363d; }}
-      .l1 {{ fill: #6b1a1a; }}
-      .l2 {{ fill: #c92a2a; }}
-      .l3 {{ fill: #ff4d4d; }}
-      .l4 {{ fill: #d4af37; }}
-    </style>
-  </defs>
-
-  <!-- Frame -->
-  <rect class="bg" x="4" y="4" width="812" height="217" rx="8" />
-  <text class="corner" x="14" y="24">╔</text>
-  <text class="corner" x="794" y="24">╗</text>
-  <text class="corner" x="14" y="212">╚</text>
-  <text class="corner" x="794" y="212">╝</text>
-
-  <!-- Header -->
-  <g class="mono">
-    <text class="gold" x="38" y="40">❖ OFFERINGS // CONTRIBUTION HEATMAP</text>
-    <text class="muted" x="782" y="40" text-anchor="end">{total} commits in the last year</text>
-    <text class="crimson" x="38" y="56">══════════════════════════════════════════════════════════════════════════════════════════</text>
-
-    <!-- Day Labels -->
-    <text class="muted" x="38" y="100">Mon</text>
-    <text class="muted" x="38" y="132">Wed</text>
-    <text class="muted" x="38" y="164">Fri</text>
-  </g>
-
-  <!-- ASCII Heatmap Grid -->
-  <g>
-{cells_svg}
-  </g>
-
-  <!-- Legend -->
-  <g class="mono">
-    <text class="muted" x="628" y="202">Less</text>
-    <text class="cell l0" x="670" y="202">·</text>
-    <text class="cell l1" x="686" y="202">░</text>
-    <text class="cell l2" x="702" y="202">▒</text>
-    <text class="cell l3" x="718" y="202">▓</text>
-    <text class="cell l4" x="734" y="202">█</text>
-    <text class="muted" x="752" y="202">More</text>
-  </g>
+def render(total, levels):
+    colors = ["#293442", "#377b75", "#80dbc1", "#ff8060", "#ffda83"]
+    cells = []
+    for col, week in enumerate(levels):
+        for row, level in enumerate(week):
+            cells.append(f'<rect x="{91+17*col}" y="{106+19*row}" fill="{colors[level]}" width="13" height="15" rx="4"/>')
+    legend = "".join(
+        f'<rect x="{745+i*20}" y="264" width="14" height="15" rx="4" fill="{color}"/>'
+        for i, color in enumerate(colors)
+    )
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 310" width="1000" height="310">
+<style>text{{font:17px monospace;fill:#a7cfc7}}.title{{font:bold 42px Georgia,serif;fill:#ffe6ad}}</style>
+<defs><linearGradient id="night" x2="1" y2="1"><stop stop-color="#102933"/><stop offset=".68" stop-color="#0c111c"/></linearGradient></defs>
+<rect width="1000" height="310" rx="18" fill="url(#night)"/>
+<g transform="translate(56 47)">
+<path stroke="#ffc469" stroke-width="3" d="M0 -32v62m-10 -20h20m-20 44h20"/>
+<rect x="-17" y="-21" width="34" height="42" rx="15" fill="#ec6040"/>
+<ellipse rx="8" ry="21" fill="#ffba62"/></g>
+<text x="92" y="62" class="title">Offerings</text>
+<text x="961" y="57" text-anchor="end" style="font:24px Georgia,serif;fill:#ffdfa2">{total:,} contributions in the past year</text>
+<path d="M39 85H961" stroke="#416260"/>
+<text x="38" y="143">Mon</text><text x="38" y="181">Wed</text><text x="38" y="219">Fri</text>
+<g transform="translate(0 5)">{"".join(cells)}</g>
+<text x="39" y="278">II  /  {len(levels)} WEEKS</text>
+<text x="681" y="278">Less</text>{legend}<text x="854" y="278">More</text>
 </svg>
-'''
+"""
 
+
+levels = [[sum(day["contributionCount"] >= limit for limit in (1, 3, 6, 10))
+           for day in week["contributionDays"]] for week in weeks]
+svg = render(total, levels)
 Path("contrib.svg").write_text(svg, encoding="utf-8")
