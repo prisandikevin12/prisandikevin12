@@ -1,9 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 180" width="500" height="180">
 <style>text{font-family:'Courier New',monospace;fill:#ffe7b2} .jade{fill:#8de3ca}.red{fill:#ff8067}.ivory{fill:#fff4da} @media(prefers-reduced-motion:no-preference){.spark{animation:pulse 3s ease-in-out infinite alternate}.drift{animation:glide 9s ease-in-out infinite alternate}.swing{animation:sway 4s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:top center}}@keyframes pulse{to{opacity:.32}}@keyframes glide{to{transform:translateX(22px)}}@keyframes sway{from{transform:rotate(-6deg)}to{transform:rotate(6deg)}}</style>
 <rect width="100%" height="100%" rx="18" fill="#0c111c"/>
-<text x="24" y="37" font-size="16" class="jade">02  /  Go / Docker</text>
-<text x="24" y="86" font-size="28" font-weight="bold">pgvault</text>
-<g class="spark" xml:space="preserve"><text class="jade" x="368" y="28" font-size="20"> .-----. </text><text class="jade" x="368" y="47" font-size="20">(_______)</text><text class="jade" x="368" y="66" font-size="20">|  [#]  |</text><text class="jade" x="368" y="85" font-size="20">|-------|</text><text class="jade" x="368" y="104" font-size="20"> '-----' </text></g>
-<path stroke="#374052" d="M24 121H476"/>
-<text x="24" y="155" class="ivory" font-size="19">Streaming PostgreSQL backups</text><text x="449" y="156" font-size="24" class="jade">↗</text>
+<defs><linearGradient id="t"><stop stop-color="#0c111c"/><stop offset="1" stop-color="#102931"/></linearGradient></defs>
+<rect width="500" height="180" rx="18" fill="url(#t)"/>
+<g transform="translate(421 77)" fill="none" stroke="#85e0cc" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+<circle r="49" opacity=".45" stroke-width="1"/><circle r="55" stroke-dasharray="1 7.64" stroke-width="1.5" opacity=".55"/><path d="M-26 -18v35a26 10 0 0 0 52 0v-35M-26 -6a26 10 0 0 0 52 0M-26 6a26 10 0 0 0 52 0"/><ellipse cy="-18" rx="26" ry="10"/><path fill="#133137" d="M0 5l16 6q0 16 -16 24q-16 -8 -16 -24Z"/><path d="M-6 18l4 4 9 -10" class="spark"/></g>
+<text x="25" y="40" font-size="17" class="jade">02  /  Go / Docker</text>
+<text x="24" y="94" style="font: bold 37px Georgia,serif">pgvault</text>
+<path stroke="#85e0cc" opacity=".45" d="M25 116h310"/>
+<text x="25" y="151" class="ivory" style="font: 20px Arial,sans-serif">Streaming PostgreSQL backups</text><path stroke="#85e0cc" stroke-width="2" fill="none" d="M454 156l14 -14m-14 0h14v14"/>
 </svg>
