@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 180" width="500" height="180">
+<style>text{font-family:'Courier New',monospace;fill:#ffe7b2} .jade{fill:#8de3ca}.red{fill:#ff8067}.ivory{fill:#fff4da} @media(prefers-reduced-motion:no-preference){.spark{animation:pulse 3s ease-in-out infinite alternate}.drift{animation:glide 9s ease-in-out infinite alternate}.swing{animation:sway 4s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:top center}}@keyframes pulse{to{opacity:.32}}@keyframes glide{to{transform:translateX(22px)}}@keyframes sway{from{transform:rotate(-6deg)}to{transform:rotate(6deg)}}</style>
+<rect width="100%" height="100%" rx="18" fill="#0c111c"/>
+<text x="24" y="37" font-size="16" class="jade">04  /  Canvas / JS</text>
+<text x="24" y="86" font-size="28" font-weight="bold">Lily-Ascii</text>
+<g class="spark" xml:space="preserve"><text class="jade" x="368" y="28" font-size="20">    ^    </text><text class="jade" x="368" y="47" font-size="20"> \ ( ) / </text><text class="jade" x="368" y="66" font-size="20">  \_V_/  </text><text class="jade" x="368" y="85" font-size="20">  > | &lt;  </text><text class="jade" x="368" y="104" font-size="20">    |    </text></g>
+<path stroke="#374052" d="M24 121H476"/>
+<text x="24" y="155" class="ivory" font-size="19">A lily in bloom, drawn in code</text><text x="449" y="156" font-size="24" class="jade">↗</text>
+</svg>
