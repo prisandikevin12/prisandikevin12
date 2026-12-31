@@ -1,9 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 180" width="500" height="180">
 <style>text{font-family:'Courier New',monospace;fill:#ffe7b2} .jade{fill:#8de3ca}.red{fill:#ff8067}.ivory{fill:#fff4da} @media(prefers-reduced-motion:no-preference){.spark{animation:pulse 3s ease-in-out infinite alternate}.drift{animation:glide 9s ease-in-out infinite alternate}.swing{animation:sway 4s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:top center}}@keyframes pulse{to{opacity:.32}}@keyframes glide{to{transform:translateX(22px)}}@keyframes sway{from{transform:rotate(-6deg)}to{transform:rotate(6deg)}}</style>
 <rect width="100%" height="100%" rx="18" fill="#0c111c"/>
-<text x="24" y="37" font-size="16" class="red">01  /  Flutter / FFmpeg</text>
-<text x="24" y="86" font-size="28" font-weight="bold">audiophile_toolkit</text>
-<g class="spark" xml:space="preserve"><text class="red" x="368" y="28" font-size="20">&#160;&#160;&#160;&#160;|    </text><text class="red" x="368" y="47" font-size="20">&#160;&#160;| | |  </text><text class="red" x="368" y="66" font-size="20">| | | | |</text><text class="red" x="368" y="85" font-size="20">&#160;&#160;| | |  </text><text class="red" x="368" y="104" font-size="20">&#160;&#160;&#160;&#160;|    </text></g>
-<path stroke="#374052" d="M24 121H476"/>
-<text x="24" y="155" class="ivory" font-size="19">Audio inspection &amp; blind ABX tests</text><text x="449" y="156" font-size="24" class="red">↗</text>
+<defs><linearGradient id="t"><stop stop-color="#0c111c"/><stop offset="1" stop-color="#2c1b27"/></linearGradient></defs>
+<rect width="500" height="180" rx="18" fill="url(#t)"/>
+<g transform="translate(421 77)" fill="none" stroke="#ff9275" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round">
+<circle r="49" opacity=".45" stroke-width="1"/><circle r="55" stroke-dasharray="1 7.64" stroke-width="1.5" opacity=".55"/><path d="M-32 -6v12" stroke-width="4" class="spark" style="animation-delay:-0s"/><path d="M-25 -13v26" stroke-width="4" class="spark" style="animation-delay:-0.6s"/><path d="M-18 -22v44" stroke-width="4" class="spark" style="animation-delay:-1.2s"/><path d="M-11 -10v20" stroke-width="4" class="spark" style="animation-delay:-1.7999999999999998s"/><path d="M-4 -30v60" stroke-width="4" class="spark" style="animation-delay:-2.4s"/><path d="M3 -18v36" stroke-width="4" class="spark" style="animation-delay:-3s"/><path d="M10 -8v16" stroke-width="4" class="spark" style="animation-delay:-3.5999999999999996s"/><path d="M17 -21v42" stroke-width="4" class="spark" style="animation-delay:-4.2s"/><path d="M24 -12v24" stroke-width="4" class="spark" style="animation-delay:-4.8s"/><path d="M31 -5v10" stroke-width="4" class="spark" style="animation-delay:-5.3999999999999995s"/></g>
+<text x="25" y="40" font-size="17" class="red">01  /  Flutter / FFmpeg</text>
+<text x="24" y="94" style="font: bold 37px Georgia,serif">Audio Toolkit</text>
+<path stroke="#ff9275" opacity=".45" d="M25 116h310"/>
+<text x="25" y="151" class="ivory" style="font: 20px Arial,sans-serif">Audio inspection &amp; blind ABX tests</text><path stroke="#ff9275" stroke-width="2" fill="none" d="M454 156l14 -14m-14 0h14v14"/>
 </svg>
