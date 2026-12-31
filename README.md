@@ -1,4 +1,4 @@
-<img width="100%" src="./moon-gate.svg" alt="Veezu — Kevin Pri Sandi, Jakarta. Desktop tools, web systems and generative ASCII art." />
+<img width="100%" src="./moon-gate.svg" alt="Veezu — Kevin Pri Sandi, Jakarta. Desktop tools, web systems and generative art." />
 
 <p align="center">
 <a href="https://github.com/prisandikevin12/audiophile_toolkit"><img width="49%" src="./scroll-0.svg" alt="audiophile_toolkit — Audio inspection &amp; blind ABX tests" /></a>
@@ -11,12 +11,16 @@
 <img width="100%" src="./ciamsi.svg" alt="Ciamsi — daily coding fortune" />
 
 <details>
-<summary>☾ &nbsp; Enter the old temple · ASCII archive</summary>
+<summary><strong>☾ &nbsp; Enter the Old Temple</strong> &nbsp; · &nbsp; Explore the archive</summary>
 
-![Original temple](./temple.svg)
+<br />
 
-![Contribution heatmap](./contrib.svg)
+<img width="100%" src="./old-temple.svg" alt="A moonlit garden with a red bridge and koi. Before the moon gate, I built a temple one character at a time." />
 
-![Bamboo and moonlit koi pond](./koi-pond.svg)
+<p align="center">
+<a href="./temple.svg">I &nbsp; Original sanctuary</a> &nbsp; · &nbsp;
+<a href="./contrib.svg">II &nbsp; Offerings</a> &nbsp; · &nbsp;
+<a href="./koi-pond.svg">III &nbsp; Still waters</a>
+</p>
 
 </details>
