@@ -17,10 +17,13 @@
 
 <img width="100%" src="./old-temple.svg" alt="A moonlit garden with a red bridge and koi. Before the moon gate, I built a temple one character at a time." />
 
+<img width="100%" src="./sanctuary.svg" alt="Sanctuary — Kevin Pri Sandi, Jakarta. Dart, TypeScript, Java, SQL and JavaScript. Flutter, React, PostgreSQL and FFmpeg." />
+
+<img width="100%" src="./contrib.svg" alt="Offerings — GitHub contribution calendar for the last 52 weeks" />
+
 <p align="center">
-<a href="./temple.svg">I &nbsp; Original sanctuary</a> &nbsp; · &nbsp;
-<a href="./contrib.svg">II &nbsp; Offerings</a> &nbsp; · &nbsp;
-<a href="./koi-pond.svg">III &nbsp; Still waters</a>
+<a href="./temple.svg">Original ASCII sanctuary</a> &nbsp; · &nbsp;
+<a href="./koi-pond.svg">Still waters</a>
 </p>
 
 </details>
