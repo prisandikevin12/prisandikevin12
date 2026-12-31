@@ -20,74 +20,51 @@ wib = timezone(timedelta(hours=7))
 today = datetime.now(wib).strftime("%Y-%m-%d")
 hanzi, rank, wisdom, omen = random.choice(FORTUNES)
 
-wrapped = textwrap.wrap(wisdom, width=56)
-w_line1 = html.escape(wrapped[0])
-w_line2 = html.escape(wrapped[1]) if len(wrapped) > 1 else ""
-omen_esc = html.escape(omen)
-
-# Susun karakter Mandarin vertikal di dalam stempel merah
-if len(hanzi) == 2:
-    seal_text = (
-        f'<text class="seal-char" x="88" y="84" text-anchor="middle">{hanzi[0]}</text>\n'
-        f'  <text class="seal-char" x="88" y="122" text-anchor="middle">{hanzi[1]}</text>'
+def render(hanzi, rank, wisdom, omen, date):
+    lines = textwrap.wrap(wisdom, width=43)
+    height = 276 + 34 * max(0, len(lines) - 2)
+    seal = "".join(
+        f'<text x="127" y="{155 + (i - (len(hanzi)-1)/2)*57}" text-anchor="middle" font-size="53" font-weight="bold">{html.escape(ch)}</text>'
+        for i, ch in enumerate(hanzi)
     )
-else:
-    seal_text = f'<text class="seal-char" x="88" y="106" text-anchor="middle">{hanzi}</text>'
-
-wisdom_svg = f'<text x="175" y="106"><tspan class="label">wisdom </tspan><tspan class="muted">: </tspan><tspan class="val">{w_line1}</tspan></text>'
-if w_line2:
-    wisdom_svg += f'\n    <text x="175" y="124"><tspan class="val">         {w_line2}</tspan></text>'
-    omen_y = 148
-else:
-    omen_y = 132
-
-svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 175" width="820" height="175">
-  <defs>
-    <style>
-      .bg {{ fill: #0d1117; stroke: #8b1e1e; stroke-width: 1.5; }}
-      .corner {{ fill: #d4af37; font-family: 'Courier New', Consolas, monospace; font-size: 14px; }}
-      .mono {{ font-family: 'Courier New', Consolas, monospace; font-size: 13px; white-space: pre; }}
-      .gold {{ fill: #d4af37; font-weight: bold; }}
-      .crimson {{ fill: #e03131; }}
-      .label {{ fill: #d4af37; font-weight: bold; }}
-      .val {{ fill: #e6edf3; }}
-      .muted {{ fill: #6e7681; }}
-      .divider {{ stroke: #30363d; stroke-width: 1; stroke-dasharray: 4 4; }}
-      .seal-box {{ fill: #1a0b0b; stroke: #c92a2a; stroke-width: 2; animation: sealGlow 3s infinite ease-in-out; }}
-      .seal-char {{ fill: #ff4d4d; font-family: serif; font-size: 32px; font-weight: bold; animation: sealGlow 3s infinite ease-in-out; }}
-
-      @keyframes sealGlow {{
-        0%, 100% {{ opacity: 0.75; }}
-        50% {{ opacity: 1; }}
-      }}
-    </style>
-  </defs>
-
-  <!-- Frame -->
-  <rect class="bg" x="4" y="4" width="812" height="167" rx="8" />
-  <text class="corner" x="14" y="24">╔</text>
-  <text class="corner" x="794" y="24">╗</text>
-  <text class="corner" x="14" y="162">╚</text>
-  <text class="corner" x="794" y="162">╝</text>
-
-  <!-- Red Temple Seal (Left) -->
-  <rect class="seal-box" x="46" y="42" width="84" height="92" rx="6" />
-  {seal_text}
-
-  <!-- Vertical Divider -->
-  <line class="divider" x1="152" y1="28" x2="152" y2="148" />
-
-  <!-- Fortune Text (Right) -->
-  <g class="mono">
-    <text class="gold" x="175" y="42">❖ CIAMSI // DAILY CODING FORTUNE</text>
-    <text class="muted" x="780" y="42" text-anchor="end">{today} WIB</text>
-    <text class="crimson" x="175" y="58">════════════════════════════════════════════════════════════════════════</text>
-
-    <text x="175" y="82"><tspan class="label">lot    </tspan><tspan class="muted">: </tspan><tspan class="crimson" font-weight="bold">{rank}</tspan></text>
-    {wisdom_svg}
-    <text x="175" y="{omen_y}"><tspan class="label">omen   </tspan><tspan class="muted">: </tspan><tspan class="val">{omen_esc}</tspan></text>
-  </g>
+    quote = "".join(
+        f'<text x="250" y="{137 + 34*i + (17 if len(lines)==1 else 0)}" font-size="29">{html.escape(line)}</text>'
+        for i, line in enumerate(lines)
+    )
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="{height}" viewBox="0 0 1000 {height}">
+<style>
+text {{font-family:Georgia,serif;fill:#fff0cb}}
+.meta {{font:18px 'Courier New',monospace;fill:#94dfcf}}
+@media(prefers-reduced-motion:no-preference) {{.halo {{animation:glow 4s ease-in-out infinite alternate}}}}
+@keyframes glow {{to {{opacity:.45}}}}
+</style>
+<defs>
+<radialGradient id="ink" cx="13%" cy="50%" r="75%"><stop stop-color="#45212a"/><stop offset=".48" stop-color="#181621"/><stop offset="1" stop-color="#0c111c"/></radialGradient>
+<linearGradient id="seal" x2=".9" y2="1"><stop stop-color="#dc5034"/><stop offset="1" stop-color="#811f24"/></linearGradient>
+</defs>
+<rect width="1000" height="{height}" rx="18" fill="url(#ink)"/>
+<g stroke="#efa868" fill="none" class="halo">
+<circle cx="127" cy="135" r="99" stroke-dasharray="1 7" stroke-width="2"/>
+<circle cx="127" cy="135" r="91" opacity=".46"/>
+<path d="M28 135h198M127 27v216"/>
+</g>
+<rect x="76" y="62" width="102" height="146" rx="13" fill="url(#seal)" stroke="#ffc47a" stroke-width="2"/>
+<rect x="82" y="68" width="90" height="134" rx="8" stroke="#ffd291" fill="none"/>
+{seal}
+<text x="250" y="59" font-size="38" font-weight="bold">Ciamsi</text>
+<text x="398" y="57" class="meta" letter-spacing="2">DAILY CODING FORTUNE</text>
+<text x="955" y="57" text-anchor="end" class="meta">{date} WIB</text>
+<path d="M250 84H789" stroke="#705342"/>
+<text x="955" y="91" text-anchor="end" style="font:bold 18px 'Courier New',monospace;fill:#ffa480">  {html.escape(rank)}</text>
+{quote}
+<g transform="translate(250 {height-45})">
+<path fill="#ff926e" d="M0 -7l8 -8 8 8 -8 8Z"/>
+<text x="29" class="meta" letter-spacing="2">OMEN</text>
+<text x="110" font-size="23" style="fill:#b2e7da">{html.escape(omen)}</text>
+</g>
 </svg>
 '''
 
+
+svg = render(hanzi, rank, wisdom, omen, today)
 Path("ciamsi.svg").write_text(svg, encoding="utf-8")
